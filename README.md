@@ -1,2 +1,1 @@
-# csoportos-t-
-csoportositó
+
